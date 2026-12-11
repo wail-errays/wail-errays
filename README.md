@@ -8,6 +8,3 @@ I'm studying for my bac in Sciences Physiques, and I want to study AI & Data Sci
 
 - **[Tawba](https://github.com/wail-errays/tawba)** — offline Islamic dhikr app: prayer-beads counter + morning and evening adhkar, verified from Hisn al-Muslim. Live: https://wail-errays.github.io/tawba/
 
-## 📊 GitHub Stats
-
-![Wail Errays's GitHub Stats](https://github-readme-stats.vercel.app/api?username=wail-errays&show_icons=true&theme=dark)
